@@ -8,6 +8,7 @@ const orderRoutes = require('../modules/orders/routes/order.routes');
 const paymentRoutes = require('../modules/payments/routes/payment.routes');
 const adRoutes = require('../modules/ads/routes/ad.routes');
 const notificationRoutes = require('../modules/notifications/routes/notification.routes');
+const registerGuestRoutes = require('../modules/register-guest/routes/registerGuest.routes');
 
 const router = express.Router();
 
@@ -20,5 +21,6 @@ router.use('/orders', orderRoutes);
 router.use('/payments', paymentRoutes);
 router.use('/ads', adRoutes);
 router.use('/notifications', notificationRoutes);
+router.use('/register-guest', registerGuestRoutes);
 
 module.exports = router;
